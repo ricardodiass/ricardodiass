@@ -35,14 +35,14 @@ Gosto de entender os problemas desde a arquitetura até a implementação, valor
 
 ## 🚀 Projetos em destaque
 
+### [Personal Assistant](https://github.com/ricardodiass/personal-assistant)
+Assistente pessoal integrado ao WhatsApp, com funcionalidades de organização de tarefas e gestão financeira, desenvolvido com Python e FastAPI.
+
 ### [Khoda](https://github.com/ricardodiass/Khoda)
-Plataforma de gestão para varejo, com catálogo de produtos, fornecedores, controle de estoque, pedidos e relatórios. Desenvolvida com Python, FastAPI e PostgreSQL.
+Plataforma de gestão para varejo, com catálogo de produtos, fornecedores, controle de estoque, pedidos e relatórios, desenvolvida com Python, FastAPI e PostgreSQL.
 
 ### [Khoda Storefront](https://github.com/ricardodiass/khoda-storefront)
 Loja virtual independente, com catálogo público, carrinho e integração autenticada com o sistema administrativo Khoda.
-
-### [Personal Assistant](https://github.com/ricardodiass/personal-assistant)
-Assistente pessoal integrado ao WhatsApp, com funcionalidades de organização de tarefas e gestão financeira.
 
 ## 📚 Atualmente estudando
 
