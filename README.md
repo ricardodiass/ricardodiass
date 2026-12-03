@@ -1,16 +1,61 @@
-## Hi there 👋
+# Olá! Eu sou Ricardo Dias 👋
 
-<!--
-**ricardodiass/ricardodiass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Análise e Desenvolvimento de Sistemas | Estagiário de TI no ITI
 
-Here are some ideas to get you started:
+Sou estudante de Análise e Desenvolvimento de Sistemas no **UniCEUB** e atuo como estagiário de TI no **Instituto Nacional de Tecnologia da Informação (ITI)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em desenvolvimento backend, automação e infraestrutura. Meu principal foco é desenvolver aplicações com Python, construir APIs e aprofundar conhecimentos em práticas DevOps.
+
+Gosto de entender os problemas desde a arquitetura até a implementação, valorizando código organizado, testes automatizados, segurança e documentação.
+
+## 🛠️ Tecnologias e ferramentas
+
+**Backend**
+- Python
+- FastAPI
+- SQLAlchemy
+- Pydantic
+
+**Banco de dados**
+- PostgreSQL
+- SQL
+- Alembic
+
+**Infraestrutura e ferramentas**
+- Linux
+- Docker
+- Git e GitHub
+- GitHub Actions
+
+**Qualidade**
+- Pytest
+- Ruff
+- Testes automatizados
+- Integração contínua (CI)
+
+## 🚀 Projetos em destaque
+
+### [Khoda](https://github.com/ricardodiass/Khoda)
+Plataforma de gestão para varejo, com catálogo de produtos, fornecedores, controle de estoque, pedidos e relatórios. Desenvolvida com Python, FastAPI e PostgreSQL.
+
+### [Khoda Storefront](https://github.com/ricardodiass/khoda-storefront)
+Loja virtual independente, com catálogo público, carrinho e integração autenticada com o sistema administrativo Khoda.
+
+### [Personal Assistant](https://github.com/ricardodiass/personal-assistant)
+Assistente pessoal integrado ao WhatsApp, com funcionalidades de organização de tarefas e gestão financeira.
+
+## 📚 Atualmente estudando
+
+- Desenvolvimento backend com Python.
+- Arquitetura e integração de APIs.
+- Docker, Linux e automação.
+- Práticas DevOps e CI/CD.
+- Ansible e automação de infraestrutura.
+
+## 🎯 Objetivo profissional
+
+Evoluir como desenvolvedor backend, fortalecer minha experiência com Python e ampliar meus conhecimentos em infraestrutura e DevOps, contribuindo para o desenvolvimento de soluções confiáveis e bem estruturadas.
+
+---
+
+**Obrigado por visitar meu perfil!**
