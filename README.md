@@ -62,6 +62,11 @@ Loja virtual independente, com catálogo público, carrinho e integração auten
 
 Evoluir como desenvolvedor backend, fortalecer minha experiência com Python e ampliar meus conhecimentos em infraestrutura e DevOps, contribuindo para o desenvolvimento de soluções confiáveis e bem estruturadas.
 
+## 📬 Contato
+
+- **LinkedIn:** [Ricardo Dias](https://www.linkedin.com/in/ricardo-dias-b99040325/)
+- **GitHub:** [@ricardodiass](https://github.com/ricardodiass)
+
 ---
 
 **Obrigado por visitar meu perfil!**
