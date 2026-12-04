@@ -38,11 +38,17 @@ Gosto de entender os problemas desde a arquitetura até a implementação, valor
 ### [Personal Assistant](https://github.com/ricardodiass/personal-assistant)
 Aplicação para organização de tarefas e gestão financeira, desenvolvida com Python, FastAPI e PostgreSQL. A integração com WhatsApp está planejada, mas ainda não foi concluída.
 
+**Demonstração:** [Abrir painel online](https://personal-assistant-demo.onrender.com/dashboard) — somente leitura, com dados fictícios.
+
 ### [Khoda](https://github.com/ricardodiass/Khoda)
 Plataforma de gestão para varejo, com catálogo de produtos, fornecedores, controle de estoque, pedidos e relatórios, desenvolvida com Python, FastAPI e PostgreSQL.
 
+**Aplicação:** [Acessar Khoda](https://khoda-admin.onrender.com/).
+
 ### [Khoda Storefront](https://github.com/ricardodiass/khoda-storefront)
 Loja virtual independente, com catálogo público, carrinho e integração autenticada com o sistema administrativo Khoda.
+
+**Aplicação:** [Acessar Khoda Storefront](https://khoda-storefront.onrender.com/).
 
 ## 📚 Atualmente estudando
 
