@@ -69,12 +69,15 @@ O [README do projeto](https://github.com/ricardodiass/alert-router#readme) apres
 
 ### [Kubernetes CLI](https://github.com/ricardodiass/kubernetes-cli)
 
+[![Kubernetes CLI CI](https://github.com/ricardodiass/kubernetes-cli/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ricardodiass/kubernetes-cli/actions/workflows/ci.yml)
+
 Ferramenta de linha de comando desenvolvida em Python para consultar Pods de um cluster Kubernetes e exibir as imagens utilizadas pelos contêineres.
 
 - Lista Pods de todos os namespaces ou filtra por namespace.
 - Utiliza o contexto e as credenciais configurados no kubeconfig local.
 - Consulta a API do Kubernetes em modo somente leitura.
 - Inclui arquivos de exemplo para laboratório local com **kind**.
+- Possui testes com Pytest, análise com Ruff e CI para Python 3.10 e 3.12.
 
 O [README do projeto](https://github.com/ricardodiass/kubernetes-cli#readme) apresenta a instalação, configuração de acesso ao cluster e exemplos de uso.
 
