@@ -50,8 +50,6 @@ Plataforma de monitoramento de infraestrutura desenvolvida com Python. Reúne co
 - Dashboards no Grafana e notificações de alertas pelo Discord.
 - Execução dos serviços com Docker Compose, testes automatizados e CI.
 
-![Painel web do InfraWatch](https://raw.githubusercontent.com/ricardodiass/infrawatch/main/docs/screenshots/infrawatch-agent-dashboard.webp)
-
 **Demonstração:** o painel é executado localmente. O [README do projeto](https://github.com/ricardodiass/infrawatch#readme) apresenta outras capturas de tela, arquitetura e instruções de execução.
 
 ### [Personal Assistant](https://github.com/ricardodiass/personal-assistant)
