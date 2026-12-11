@@ -53,6 +53,20 @@ Plataforma de monitoramento de infraestrutura desenvolvida com Python. Reúne co
 
 **Demonstração:** o painel é executado localmente. O [README do projeto](https://github.com/ricardodiass/infrawatch#readme) apresenta outras capturas de tela, arquitetura e instruções de execução.
 
+### [Alert Router](https://github.com/ricardodiass/alert-router)
+
+[![Alert Router CI](https://github.com/ricardodiass/alert-router/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ricardodiass/alert-router/actions/workflows/ci.yml)
+
+Serviço desenvolvido com **Python e FastAPI** que recebe alertas do Prometheus Alertmanager e encaminha notificações para o Discord, diferenciando eventos ativos (`firing`) e resolvidos (`resolved`).
+
+- Monitoramento de contêineres com **Prometheus, Alertmanager e cAdvisor**.
+- Regras de memória específicas para cada serviço, com limites configurados por contêiner.
+- Notificações no Discord por webhook, com tratamento de falhas e tentativas de reenvio pelo Alertmanager.
+- Execução integrada com Docker Compose.
+- Testes automatizados com Pytest e CI pelo GitHub Actions.
+
+O [README do projeto](https://github.com/ricardodiass/alert-router#readme) apresenta a arquitetura, configuração do laboratório, endpoints e instruções para executar os testes.
+
 ### [Kubernetes CLI](https://github.com/ricardodiass/kubernetes-cli)
 
 Ferramenta de linha de comando desenvolvida em Python para consultar Pods de um cluster Kubernetes e exibir as imagens utilizadas pelos contêineres.
