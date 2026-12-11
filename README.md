@@ -80,7 +80,7 @@ Loja virtual independente, com catálogo público, carrinho e integração auten
 
 ## 🎯 Objetivo profissional
 
-Construir minha carreira em **DevOps e infraestrutura**, aprofundando conhecimentos em Linux, redes, automação, monitoramento e segurança. Quero aplicar minha experiência com Python e desenvolvimento backend para criar soluções confiáveis, automatizadas e bem estruturadas.
+Construir minha carreira em **DevOps e infraestrutura**, aprofundando conhecimentos em Linux, redes, automação, observabilidade e segurança da informação. Tenho interesse no desenvolvimento de **scripts e ferramentas de automação com Python**, aplicando programação para otimizar processos, integrar serviços e simplificar atividades operacionais. Busco unir essas competências para contribuir com ambientes mais confiáveis, seguros e eficientes.
 
 ## 📬 Contato
 
