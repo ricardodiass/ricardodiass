@@ -24,6 +24,7 @@ Gosto de compreender os problemas desde a arquitetura até a implementação, va
 **Infraestrutura e observabilidade**
 - Linux
 - Docker e Docker Compose
+- Kubernetes e kind
 - Prometheus
 - Grafana
 - Alertmanager
@@ -51,6 +52,17 @@ Plataforma de monitoramento de infraestrutura desenvolvida com Python. Reúne co
 - Execução dos serviços com Docker Compose, testes automatizados e CI.
 
 **Demonstração:** o painel é executado localmente. O [README do projeto](https://github.com/ricardodiass/infrawatch#readme) apresenta outras capturas de tela, arquitetura e instruções de execução.
+
+### [Kubernetes CLI](https://github.com/ricardodiass/kubernetes-cli)
+
+Ferramenta de linha de comando desenvolvida em Python para consultar Pods de um cluster Kubernetes e exibir as imagens utilizadas pelos contêineres.
+
+- Lista Pods de todos os namespaces ou filtra por namespace.
+- Utiliza o contexto e as credenciais configurados no kubeconfig local.
+- Consulta a API do Kubernetes em modo somente leitura.
+- Inclui arquivos de exemplo para laboratório local com **kind**.
+
+O [README do projeto](https://github.com/ricardodiass/kubernetes-cli#readme) apresenta a instalação, configuração de acesso ao cluster e exemplos de uso.
 
 ### [Personal Assistant](https://github.com/ricardodiass/personal-assistant)
 
