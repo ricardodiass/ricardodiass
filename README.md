@@ -48,6 +48,7 @@ Plataforma de monitoramento de infraestrutura desenvolvida com Python. Reúne co
 - Coleta de CPU, memória, armazenamento e uptime.
 - Monitoramento de disponibilidade, latência e vencimento de certificados TLS.
 - API com FastAPI e PostgreSQL.
+- Interface web local para consultar o agente e cadastrar novos serviços monitorados com segurança.
 - Dashboards no Grafana e notificações de alertas pelo Discord.
 - Execução dos serviços com Docker Compose, testes automatizados e CI.
 
